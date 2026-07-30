@@ -1,7 +1,7 @@
 # Friday
 > It is the Assistant which help you everyday! 
 
-
+```
 Friday/
 ├── agent/                      # Agent 核心模块
 │   ├── __init__.py
@@ -50,12 +50,14 @@ Friday/
 ├── app.py                      # Streamlit 入口
 ├── requirements.txt            # 依赖清单
 └── README.md                   # 项目说明
+```
 
 
-| 层级 | 职责 |	示例 |
-| 入口层 | 接收用户请求，返回响应 |	app.py |
-| Agent层 |	决策逻辑、工具调用 | react_agent.py |
-| 服务层 |	业务逻辑封装 |	rag_service.py |
-| 数据层 |	数据存储与检索 | vector_store.py |
-| 模型层 |	模型创建与管理 | factory.py |
-| 工具层 |	通用工具函数 |	utils/* |
+| 层级    | 职责                   | 示例            |
+| ------- | ---------------------- | --------------- |
+| 入口层  | 接收用户请求，返回响应 | app.py          |
+| Agent层 | 决策逻辑、工具调用     | react_agent.py  |
+| 服务层  | 业务逻辑封装           | rag_service.py  |
+| 数据层  | 数据存储与检索         | vector_store.py |
+| 模型层  | 模型创建与管理         | factory.py      |
+| 工具层  | 通用工具函数           | utils/*         |

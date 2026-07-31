@@ -1,3 +1,4 @@
 .env
 .vscode
 .github
+__pycache__

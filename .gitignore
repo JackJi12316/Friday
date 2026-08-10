@@ -2,3 +2,5 @@
 .vscode
 .github
 __pycache__
+test*
+.idea

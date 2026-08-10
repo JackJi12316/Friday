@@ -1,0 +1,6 @@
+FILE_RESULT_CODE = {
+    "SUCCESS": 0,
+    "FILE_EXISTS": 1,
+    "UPLOAD_FAILED": 2,
+}
+
